@@ -1,4 +1,4 @@
-# Contador de d�as sin llamada
+# Contador de días sin llamada
 
 Este proyecto sirve para llevar el conteo de los días en que Raúl no te llama Patricio.
 
